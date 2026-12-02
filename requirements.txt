@@ -1,0 +1,8 @@
+duckdb>=2.0
+numpy
+pandas
+scipy
+scikit-learn
+requests
+pytest
+xgboost

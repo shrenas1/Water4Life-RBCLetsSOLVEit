@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "water4life"
+version = "1.0.0"
+description = "Early warning for long-term drinking water advisories in Ontario First Nations water systems"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Shrena Sribalan" }, { name = "Prerana Manoj" }, { name = "Arleen Walia" }]
+dependencies = ["duckdb>=2.0", "numpy", "pandas", "scipy", "scikit-learn", "requests"]
+
+[project.optional-dependencies]
+dev = ["pytest", "xgboost"]
+
+[project.scripts]
+water4life-risk = "water4life.risk_check:main"
+water4life-evaluate = "water4life.evaluate:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
