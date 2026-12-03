@@ -4,5 +4,4 @@ __pycache__/
 .pytest_cache/
 .venv/
 weather/
-docs/_summary_render.html
 .DS_Store

@@ -38,8 +38,8 @@ Main reasons:         eastern location, not surface water, stronger treatment
 
 | | ROC AUC (95% CI) | PR AUC |
 |---|---|---|
-| Original yes/no logistic regression | 0.78 (0.62–0.94) | 0.40 |
-| **Survival model (Cox), final** | **0.84 (0.70–0.97)** | **0.56** |
+| Original yes/no logistic regression | 0.78 (0.62-0.94) | 0.40 |
+| **Survival model (Cox), final** | **0.84 (0.70-0.97)** | **0.56** |
 
 - **Calibrated.** It predicts an average 8-year risk of 7.6%, and 7.6% actually happened.
 - **Ranks the right systems.** The riskiest third of systems holds **7 of the 9** advisories.
@@ -126,6 +126,6 @@ Shrena Sribalan, Prerana Manoj and Arleen Walia, University of Toronto. Thanks t
 
 ## License
 
-Code is released under the [MIT License](LICENSE). The data comes from Government of Canada open data, used under the Open Government Licence – Canada.
+Code is released under the [MIT License](LICENSE). The data comes from Government of Canada open data, used under the Open Government Licence - Canada.
 
 <p align="center"><img src="docs/assets/band.png" alt="" width="100%"></p>
